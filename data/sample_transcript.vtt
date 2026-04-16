@@ -1,0 +1,67 @@
+WEBVTT
+
+00:00:01.000 --> 00:00:05.500
+Sarah: Good morning everyone. Let's get started with our weekly product sync.
+
+00:00:06.000 --> 00:00:12.000
+Sarah: I want to cover the Q2 roadmap, the beta launch timeline, and a few customer issues.
+
+00:00:13.000 --> 00:00:20.500
+James: Morning. Before we dive in, the analytics dashboard redesign is about 80 percent done.
+
+00:00:21.000 --> 00:00:25.000
+James: I should have the final mockups ready by Friday.
+
+00:00:26.000 --> 00:00:31.000
+Sarah: Great progress. Can you share those mockups in the Figma channel once they're ready?
+
+00:00:32.000 --> 00:00:36.000
+James: Sure, I'll drop them in there by end of day Friday.
+
+00:00:37.000 --> 00:00:44.000
+Sarah: Perfect. Maria, can you give us an update on the API v2 migration?
+
+00:00:45.000 --> 00:00:55.000
+Maria: We've completed the authentication module and the rate limiting layer. The data serialization piece is still in progress.
+
+00:00:56.000 --> 00:01:02.000
+Maria: I'd estimate we're about 65 percent through the migration overall.
+
+00:01:03.000 --> 00:01:10.000
+Maria: If everything goes smoothly, we should have it done by April 30th.
+
+00:01:11.000 --> 00:01:18.000
+Maria: But I need help from the DevOps team to set up the staging environment for load testing.
+
+00:01:19.000 --> 00:01:26.000
+Sarah: James, can you coordinate with DevOps to get that staging environment set up by next Tuesday?
+
+00:01:27.000 --> 00:01:32.000
+James: Yeah, I'll reach out to Alex in DevOps today and get that scheduled.
+
+00:01:33.000 --> 00:01:40.000
+Sarah: Regarding the beta launch, we originally planned for May 15th. Are we still on track?
+
+00:01:41.000 --> 00:01:50.000
+Maria: I think we're at risk of a one-week delay because of the payment integration issues.
+
+00:01:51.000 --> 00:01:57.000
+Sarah: Maria, can you prioritize fixing those payment integration issues this week?
+
+00:01:58.000 --> 00:02:05.000
+Maria: Absolutely. I can probably have the critical fixes done by Wednesday.
+
+00:02:06.000 --> 00:02:12.000
+Sarah: James, can you help review Maria's PRs for the payment fixes?
+
+00:02:13.000 --> 00:02:20.000
+James: No problem, I'll block time for reviews on Tuesday and Wednesday.
+
+00:02:21.000 --> 00:02:30.000
+Sarah: We need to schedule a stakeholder demo by May 10th. Maria, can you prepare a demo script?
+
+00:02:31.000 --> 00:02:36.000
+Maria: Sure, I'll draft the demo script by next Monday.
+
+00:02:37.000 --> 00:02:45.000
+Sarah: Great meeting everyone. Let's reconvene next Monday. Have a productive week.
